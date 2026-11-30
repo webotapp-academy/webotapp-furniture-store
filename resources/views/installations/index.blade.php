@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">13. Installation & Assembly Management</h1>
+            <h1 class="text-sm font-bold text-slate-800">Installation & Assembly Management</h1>
             <p class="text-xs text-slate-500">Assign carpenters & technicians for bed, wardrobe and modular furniture assembly</p>
         </div>
     </div>

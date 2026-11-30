@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">11. Custom Made-to-Order Furniture</h1>
+            <h1 class="text-sm font-bold text-slate-800">Custom Made-to-Order Furniture</h1>
             <p class="text-xs text-slate-500">Bespoke timber & upholstery production tracking, dimensions, progress % & advance payments</p>
         </div>
         <a href="{{ route('custom-orders.create') }}" class="inline-flex items-center gap-1.5 bg-purple-600 hover:bg-purple-500 text-white font-bold px-3 py-1.5 rounded text-xs shadow-xs transition">

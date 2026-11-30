@@ -18,7 +18,7 @@
         </div>
     </div>
 
-    <form method="POST" action="{{ route('products.update', $product->id) }}" class="space-y-4">
+    <form method="POST" action="{{ route('products.update', $product->id) }}" enctype="multipart/form-data" class="space-y-4">
         @csrf
         @method('PUT')
 
@@ -173,6 +173,21 @@
                         <option value="active" {{ $product->status === 'active' ? 'selected' : '' }}>Active</option>
                         <option value="inactive" {{ $product->status === 'inactive' ? 'selected' : '' }}>Inactive</option>
                     </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-slate-700 mb-1">3D / AR Model File (.glb / .gltf)</label>
+                    <input type="file" name="model_3d_file" accept=".glb,.gltf"
+                           class="w-full px-2.5 py-1 border border-slate-300 rounded text-xs bg-white file:mr-2 file:py-1 file:px-2 file:rounded file:border-0 file:text-xs file:bg-slate-100 file:text-slate-700">
+                    @if($product->model_3d)
+                        <p class="text-[11px] text-emerald-600 mt-1">Current: {{ basename($product->model_3d) }}</p>
+                    @endif
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-slate-700 mb-1">Or 3D Model URL (.glb)</label>
+                    <input type="url" name="model_3d_url" value="{{ old('model_3d_url', str_starts_with($product->model_3d ?? '', 'http') ? $product->model_3d : '') }}"
+                           class="w-full px-3 py-1.5 border border-slate-300 rounded text-xs focus:ring-1 focus:ring-amber-500 outline-none" placeholder="https://.../sofa.glb">
                 </div>
             </div>
         </div>

@@ -16,6 +16,7 @@ class Product extends Model
         'brand',
         'description',
         'image',
+        'model_3d',
         'purchase_price',
         'selling_price',
         'mrp',
@@ -60,6 +61,19 @@ class Product extends Model
     public function stockMovements(): HasMany
     {
         return $this->hasMany(StockMovement::class);
+    }
+
+    public function getModel3dUrlAttribute(): ?string
+    {
+        if (!$this->model_3d) {
+            return null;
+        }
+
+        if (str_starts_with($this->model_3d, 'http://') || str_starts_with($this->model_3d, 'https://')) {
+            return $this->model_3d;
+        }
+
+        return asset('storage/' . ltrim($this->model_3d, '/'));
     }
 
     public function isLowStock(): bool

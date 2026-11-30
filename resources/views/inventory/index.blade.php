@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">4. Inventory & Stock Valuation</h1>
+            <h1 class="text-sm font-bold text-slate-800">Inventory & Stock Valuation</h1>
             <p class="text-xs text-slate-500">Track showroom stock, low-stock warnings, inventory valuation and manual adjustments</p>
         </div>
         <div class="flex flex-wrap items-center gap-2">

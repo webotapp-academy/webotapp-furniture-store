@@ -47,6 +47,31 @@
         </div>
     </div>
 
+    @if($product->model_3d_url)
+    <!-- 3D / AR Furniture Preview -->
+    <div class="bg-white rounded-lg border border-slate-200 shadow-xs overflow-hidden">
+        <div class="px-4 py-2.5 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+            <span class="font-bold text-xs text-slate-800 uppercase tracking-wide">
+                <i class="fa-solid fa-cube text-amber-600 mr-1"></i> Interactive 3D &amp; AR Preview
+            </span>
+            <span class="text-[11px] text-slate-500">Drag to rotate &bull; Scroll to zoom &bull; AR on mobile</span>
+        </div>
+        <div class="p-3 bg-slate-50/50">
+            <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+            <model-viewer
+                src="{{ $product->model_3d_url }}"
+                alt="{{ $product->name }}"
+                ar
+                ar-modes="webxr scene-viewer quick-look"
+                camera-controls
+                auto-rotate
+                shadow-intensity="1"
+                style="width: 100%; height: 380px; background-color: #f8fafc; border-radius: 6px;">
+            </model-viewer>
+        </div>
+    </div>
+    @endif
+
     <!-- Specifications Table -->
     <div class="bg-white rounded-lg border border-slate-200 shadow-xs overflow-hidden">
         <div class="px-4 py-2.5 bg-slate-50 border-b border-slate-200 font-bold text-xs text-slate-800 uppercase tracking-wide">

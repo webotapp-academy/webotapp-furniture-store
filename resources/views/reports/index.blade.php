@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs no-print">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">16. Business Reports & Analytics</h1>
+            <h1 class="text-sm font-bold text-slate-800">Business Reports & Analytics</h1>
             <p class="text-xs text-slate-500">Sales, purchases, profit estimates, inventory valuation, outstanding ledgers & CSV exports</p>
         </div>
         <div class="flex items-center gap-2">

@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">17. User & Staff Management</h1>
+            <h1 class="text-sm font-bold text-slate-800">User & Staff Management</h1>
             <p class="text-xs text-slate-500">Single business, single branch &bull; Manage Admin & Staff accounts with role-based permissions</p>
         </div>
         <button type="button" @click="userModal = true" class="px-3 py-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded text-xs shadow-xs transition">

@@ -81,6 +81,8 @@ class ProductController extends Controller
             'finish' => 'nullable|string|max:100',
             'upholstery_type' => 'nullable|string|max:100',
             'warranty_period' => 'nullable|string|max:100',
+            'model_3d_file' => 'nullable|file|max:51200',
+            'model_3d_url' => 'nullable|string|max:500',
             'has_variations' => 'nullable|boolean',
             'variations' => 'nullable|array',
             'variations.*.name' => 'required_with:variations|string',
@@ -94,6 +96,8 @@ class ProductController extends Controller
         $hasVariations = $request->has('has_variations') && !empty($request->variations);
         $validated['has_variations'] = $hasVariations;
         $validated['mrp'] = $validated['mrp'] ?? $validated['selling_price'];
+        $validated['model_3d'] = $this->resolveModel3d($request);
+        unset($validated['model_3d_file'], $validated['model_3d_url']);
 
         DB::transaction(function () use ($validated, $request, &$product, $hasVariations) {
             $product = Product::create($validated);
@@ -198,9 +202,13 @@ class ProductController extends Controller
             'finish' => 'nullable|string|max:100',
             'upholstery_type' => 'nullable|string|max:100',
             'warranty_period' => 'nullable|string|max:100',
+            'model_3d_file' => 'nullable|file|max:51200',
+            'model_3d_url' => 'nullable|string|max:500',
         ]);
 
         $validated['mrp'] = $validated['mrp'] ?? $validated['selling_price'];
+        $validated['model_3d'] = $this->resolveModel3d($request, $product->model_3d);
+        unset($validated['model_3d_file'], $validated['model_3d_url']);
 
         $product->update($validated);
 
@@ -251,6 +259,22 @@ class ProductController extends Controller
     public function barcode(Product $product)
     {
         return view('products.barcode', compact('product'));
+    }
+
+    /**
+     * Resolve uploaded .glb/.gltf file or external URL for 3D model preview.
+     */
+    private function resolveModel3d(Request $request, ?string $existing = null): ?string
+    {
+        if ($request->hasFile('model_3d_file')) {
+            return $request->file('model_3d_file')->store('products/models', 'public');
+        }
+
+        if ($request->filled('model_3d_url')) {
+            return trim($request->input('model_3d_url'));
+        }
+
+        return $existing;
     }
 }
 

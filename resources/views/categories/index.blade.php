@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">3. Furniture Product Categories</h1>
+            <h1 class="text-sm font-bold text-slate-800">Furniture Product Categories</h1>
             <p class="text-xs text-slate-500">Organize sofas, beds, dining sets, wardrobes, chairs, and custom furniture</p>
         </div>
         <button type="button" @click="createModal = true" 

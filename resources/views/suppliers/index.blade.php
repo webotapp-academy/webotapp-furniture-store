@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">6. Supplier Management (Timber & Hardware Vendors)</h1>
+            <h1 class="text-sm font-bold text-slate-800">Supplier Management (Timber & Hardware Vendors)</h1>
             <p class="text-xs text-slate-500">Manage timber mills, hardware vendors, foam suppliers, purchase history & accounts payable</p>
         </div>
         <div class="flex items-center gap-2">

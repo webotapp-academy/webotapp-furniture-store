@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">14. Payment & Collection Center</h1>
+            <h1 class="text-sm font-bold text-slate-800">Payment & Collection Center</h1>
             <p class="text-xs text-slate-500">Track customer receipts, supplier payouts, refunds & daily showroom collections</p>
         </div>
         <button type="button" @click="payModal = true" class="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded text-xs shadow-xs transition">

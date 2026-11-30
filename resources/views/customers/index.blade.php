@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">5. Customer Directory & Ledgers</h1>
+            <h1 class="text-sm font-bold text-slate-800">Customer Directory & Ledgers</h1>
             <p class="text-xs text-slate-500">Retail clients, wholesale architects, corporate contacts, purchase history and outstanding balances</p>
         </div>
         <div class="flex items-center gap-2">

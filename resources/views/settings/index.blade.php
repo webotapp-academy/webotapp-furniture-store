@@ -4,7 +4,7 @@
 <div class="space-y-4 max-w-5xl mx-auto">
     <div class="flex items-center justify-between bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">18. Business Settings & Audit Logs</h1>
+            <h1 class="text-sm font-bold text-slate-800">Business Settings & Audit Logs</h1>
             <p class="text-xs text-slate-500">Configure showroom details, GSTIN, invoice prefix, default tax & receipt format</p>
         </div>
         <a href="{{ route('settings.profile') }}" class="px-3 py-1.5 border border-slate-300 rounded text-xs font-medium text-slate-700 hover:bg-slate-50">

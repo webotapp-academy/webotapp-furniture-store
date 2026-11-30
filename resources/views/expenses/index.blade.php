@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">15. Showroom Expenses Management</h1>
+            <h1 class="text-sm font-bold text-slate-800">Showroom Expenses Management</h1>
             <p class="text-xs text-slate-500">Track shop rent, electricity, staff salaries, freight & packaging expenses</p>
         </div>
         <div class="flex items-center gap-2">

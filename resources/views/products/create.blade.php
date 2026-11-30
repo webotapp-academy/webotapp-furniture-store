@@ -29,7 +29,7 @@
         </a>
     </div>
 
-    <form method="POST" action="{{ route('products.store') }}" class="space-y-4">
+    <form method="POST" action="{{ route('products.store') }}" enctype="multipart/form-data" class="space-y-4">
         @csrf
 
         <!-- 1. GENERAL INFORMATION -->
@@ -196,6 +196,18 @@
                         <option value="active">Active (Available for Sale)</option>
                         <option value="inactive">Inactive (Discontinued)</option>
                     </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-slate-700 mb-1">3D / AR Model File (.glb / .gltf)</label>
+                    <input type="file" name="model_3d_file" accept=".glb,.gltf"
+                           class="w-full px-2.5 py-1 border border-slate-300 rounded text-xs bg-white file:mr-2 file:py-1 file:px-2 file:rounded file:border-0 file:text-xs file:bg-slate-100 file:text-slate-700">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-slate-700 mb-1">Or 3D Model URL (.glb)</label>
+                    <input type="url" name="model_3d_url" value="{{ old('model_3d_url') }}"
+                           class="w-full px-3 py-1.5 border border-slate-300 rounded text-xs focus:ring-1 focus:ring-amber-500 outline-none" placeholder="https://.../sofa.glb">
                 </div>
             </div>
         </div>

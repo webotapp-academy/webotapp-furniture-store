@@ -33,11 +33,12 @@ class CustomOrderController extends Controller
         }
 
         $orders = $query->latest('id')->paginate(15)->withQueryString();
-        $activeCount = CustomOrder::whereNotIn('status', ['delivered', 'cancelled'])->count();
-        $totalAgreed = CustomOrder::sum('agreed_price');
-        $totalAdvance = CustomOrder::sum('advance_amount');
+        $activeOrdersCount = CustomOrder::whereNotIn('status', ['delivered', 'cancelled'])->count();
+        $totalCustomRevenue = (float) CustomOrder::sum('agreed_price');
+        $totalAdvance = (float) CustomOrder::sum('advance_amount');
+        $totalBalanceDue = max(0, $totalCustomRevenue - $totalAdvance);
 
-        return view('custom_orders.index', compact('orders', 'activeCount', 'totalAgreed', 'totalAdvance'));
+        return view('custom-orders.index', compact('orders', 'activeOrdersCount', 'totalCustomRevenue', 'totalBalanceDue'));
     }
 
     public function create()
@@ -46,7 +47,7 @@ class CustomOrderController extends Controller
         $count = CustomOrder::count() + 1;
         $nextOrderNo = 'CUST-' . date('Y') . '-' . str_pad($count, 4, '0', STR_PAD_LEFT);
 
-        return view('custom_orders.create', compact('customers', 'nextOrderNo'));
+        return view('custom-orders.create', compact('customers', 'nextOrderNo'));
     }
 
     public function store(Request $request)
@@ -135,7 +136,7 @@ class CustomOrderController extends Controller
     public function show(CustomOrder $customOrder)
     {
         $customOrder->load(['customer', 'user', 'progressLogs.updatedBy', 'payments']);
-        return view('custom_orders.show', compact('customOrder'));
+        return view('custom-orders.show', compact('customOrder'));
     }
 
     public function updateProgress(Request $request, CustomOrder $customOrder)

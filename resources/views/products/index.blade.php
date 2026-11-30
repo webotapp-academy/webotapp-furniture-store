@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">2. Furniture Products Management</h1>
+            <h1 class="text-sm font-bold text-slate-800">Furniture Products Management</h1>
             <p class="text-xs text-slate-500">Catalog of showroom furniture items, materials, variations & stock alerts</p>
         </div>
         <div class="flex items-center gap-2">

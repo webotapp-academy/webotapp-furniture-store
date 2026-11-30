@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">10. Customer Orders Pipeline</h1>
+            <h1 class="text-sm font-bold text-slate-800">Customer Orders Pipeline</h1>
             <p class="text-xs text-slate-500">Confirmed orders from showroom & quotations through processing, ready, dispatch & delivery</p>
         </div>
         <a href="{{ route('quotations.create') }}" class="px-3 py-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded text-xs shadow-xs transition">

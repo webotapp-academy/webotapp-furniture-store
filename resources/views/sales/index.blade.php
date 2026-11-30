@@ -5,7 +5,7 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-3.5 rounded-lg border border-slate-200 shadow-xs">
         <div>
-            <h1 class="text-sm font-bold text-slate-800">8. Sales & Invoicing Records</h1>
+            <h1 class="text-sm font-bold text-slate-800">Sales & Invoicing Records</h1>
             <p class="text-xs text-slate-500">Retail sales, credit bills, payment statuses and tax invoices</p>
         </div>
         <a href="{{ route('sales.pos') }}" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-3.5 py-1.5 rounded text-xs shadow-xs transition">
